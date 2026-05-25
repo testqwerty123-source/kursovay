@@ -292,9 +292,7 @@ def simulate_sir(
 
             if rng.random() < params.detection_prob:
                 new_state[u] = ISOLATED
-                continue
-
-            if rng.random() < params.recovery_prob:
+            elif rng.random() < params.recovery_prob:
                 new_state[u] = RECOVERED
 
         state = new_state
